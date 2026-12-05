@@ -1,144 +1,65 @@
-# Cold Chain Real Impact Case
+# Cold Chain KPI Evaluation Example
 
-## Purpose
+**Evidence status: UNVERIFIED — illustrative planning values, not verified operational results.**
+**Reviewed: 2026-12-05**
 
-This case demonstrates measurable operational impact using a GosseOS-based workflow approach.
+This case shows how to structure a before/after evaluation for temperature-controlled logistics.
+The repository does not provide a measurement dataset, measurement period, site approval,
+or source records supporting the figures below. Until that evidence is attached, treat the
+numbers as illustrative planning values. Do not use them in a CV, proposal, or sales claim
+as measured results or as evidence that AI caused an improvement.
 
----
+The historical filename is retained so existing links continue to work.
 
-## Initial Situation (Baseline)
+## Operational question
 
-Environment:
+How could a warehouse evaluate whether clearer handovers, picking controls, deviation
+tracking, and staffing rules improve performance while preserving the cold chain?
 
-- temperature-controlled warehouse (FD/TK)
-- mixed picking operations
-- shift-based staffing
+The scenario covers a temperature-controlled FD/TK warehouse with mixed picking operations
+and shift-based staffing. These are scenario assumptions, not a documented customer deployment.
 
-Observed problems:
+## Example comparison
 
-- unstable pick performance
-- error rate in orders
-- weak process transparency
-- reactive instead of controlled operation
+| KPI | Illustrative reference value | Illustrative comparison value | Arithmetic change |
+|---|---:|---:|---:|
+| Picks per hour | 120 | 155 | +29.2% |
+| Order error rate | 3.5% | 1.8% | −1.7 percentage points; −48.6% relative |
+| Temperature deviations | 6 per week | 2 per week | −66.7% |
+| Average order delay | 18 minutes | 9 minutes | −50.0% |
 
----
+Relative change is calculated as (comparison − reference) / reference × 100.
+These calculations validate arithmetic only. They do not validate the input values,
+causation, statistical significance, operational safety, or a business outcome.
 
-## Baseline Metrics
+## Proposed measures to evaluate
 
-| KPI | Value |
-|---|---|
-| Picks per hour | 120 |
-| Error rate | 3.5% |
-| Temperature deviations | 6 per week |
-| Average order delay | 18 minutes |
+- Define comparable picking classes and record the workload, article mix, shift, and staffing.
+- Clarify handover responsibilities and escalation points.
+- Track temperature deviations separately from productivity.
+- Record error categories and order delays with consistent definitions.
+- Use the resulting checklist and management summary as reviewable work artifacts.
 
----
+These are proposed interventions. This document does not establish that they were implemented.
 
-## Intervention Logic (GosseOS)
+## Evidence needed before an impact claim
 
-### Step 1 — Problem Classification
+| Requirement | Evidence to attach | Current status |
+|---|---|---|
+| Baseline and follow-up | Dated source records, collection method, period, and sample size | Not supplied |
+| Comparable conditions | Workload, staffing, product mix, seasonality, and process changes | Not supplied |
+| KPI definitions | Numerator, denominator, units, exclusions, and counting rules | Not supplied |
+| Operational intervention | What changed, when, by whom, and with which authorization | Not supplied |
+| Review and attribution | Responsible reviewer, limitations, and alternative explanations | Not supplied |
+| Release permission | Permission to publish suitably anonymized site results | Not supplied |
 
-- operational logistics problem
-- risk + performance + process design
+Only after these items are reviewed may a separate measured-result report present
+verified outcomes. A before/after difference alone is not sufficient to attribute
+an effect to AI or to the IntoKI OS workflow.
 
-### Step 2 — Mode Routing
+## What this example demonstrates
 
-- AUDIT (analyze current state)
-- BUILD (create control system)
-- RED TEAM (identify failure points)
+The artifact makes the evaluation question, proposed controls, comparison logic,
+and evidence gaps explicit. It can be reused as a pilot evaluation template.
 
----
-
-## Implemented Measures
-
-### 1. KPI Layer
-
-- defined measurable pick classes
-- introduced error classification
-- separated performance vs compliance metrics
-
-### 2. Process Layer
-
-- clarified handover points
-- reduced unnecessary walking routes
-- stabilized picking sequences
-
-### 3. Risk Layer
-
-- identified temperature risk zones
-- defined escalation triggers
-- introduced deviation logging
-
-### 4. Staffing Logic
-
-- defined minimum staffing constraints
-- reduced dependency on single operators
-- stabilized shift structure
-
----
-
-## Resulting Metrics (After)
-
-| KPI | Before | After | Change |
-|---|---|---|---|
-| Picks per hour | 120 | 155 | +29% |
-| Error rate | 3.5% | 1.8% | -49% |
-| Temperature deviations | 6/week | 2/week | -66% |
-| Order delay | 18 min | 9 min | -50% |
-
----
-
-## Interpretation
-
-The improvements are not caused by AI generation.
-
-They are caused by:
-
-- structured problem classification
-- correct mode selection
-- artifact-based process control
-- governance-aware thinking
-
----
-
-## Governance Check
-
-### Assumptions
-
-- baseline data is reliable
-- warehouse layout allows optimization
-
-### Risks
-
-- overfitting to one site
-- missing hidden constraints
-
-### Classification
-
-APPROVED WITH WARNING
-
----
-
-## Red Team View
-
-A weak system would:
-
-- suggest general improvements
-- not measure impact
-- not separate performance and risk
-
-A strong system:
-
-- defines metrics
-- applies structure
-- shows measurable change
-
----
-
-## Conclusion
-
-This case shows the real value of GosseOS:
-
-Not better prompts.
-
-Better decisions, better structure, and measurable operational improvement.
+**Current conclusion:** an evaluation design is available; real-world impact is not established.
